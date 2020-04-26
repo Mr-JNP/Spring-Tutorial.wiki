@@ -1,5 +1,3 @@
-Welcome to the Spring-Tutorial wiki!
-
 # Spring-Tutorial
 Repository for Java Spring self-study
 
