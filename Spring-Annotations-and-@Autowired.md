@@ -90,3 +90,5 @@ public class Store {
 
 ## Note:
 Any type of `@Autowired` aside from autowiring on the field works fine. Just be consistent with your `@Autowired` implementation
+
+References: <br>[1]: https://www.baeldung.com/spring-autowire <br>[2]: https://springframework.guru/spring-framework-annotations/
