@@ -26,7 +26,7 @@ Once annotation injection is enabled, autowiring can be used on properties, sett
 Noted that we only `@Autowired` the component that we implemented in the project. In another word, we do not @Autowired `int` `double` `String` etc.
 
 ## 1. @Autowired on Properties
-The annotation can be used directly on properties, therefore eliminating the need for getters and setters:
+The annotation can be used directly on properties, therefore eliminating the need for getters and setters (This is a very poor practice though!):
 ```
 @Component("item1")
 public class Item {
