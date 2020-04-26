@@ -1,6 +1,3 @@
-# Spring-Tutorial
-Repository for Java Spring self-study
-
 ## What is Inversion of Control
 
 `Inversion of Control is a principle in software engineering by which the control of objects or portions of a program is transferred to a container or framework. It's most often used in the context of object-oriented programming.`
