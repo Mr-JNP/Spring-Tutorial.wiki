@@ -91,7 +91,7 @@ public Store store() {
 ```
 In XML
 ```
-<bean id="store" class="org.baeldung.store.Store">
+<bean id="store" class="com.example.store.Store">
     <property name="item" ref="item1" />
 </bean>
 ```
