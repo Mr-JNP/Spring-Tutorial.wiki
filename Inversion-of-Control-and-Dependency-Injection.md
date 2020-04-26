@@ -89,11 +89,12 @@ public Store store() {
     return store;
 }
 ```
-
+In XML
+```
 <bean id="store" class="org.baeldung.store.Store">
     <property name="item" ref="item1" />
 </bean>
-
+```
 ## 3. Field-Based
 In case of Field-Based DI, we can inject the dependencies by marking them with an @Autowired annotation:
 
