@@ -11,6 +11,7 @@ If you are using Java-based configuration in your application you can enable ann
 @Configuration
 @ComponentScan(basePackages = { "com.example.*" })
 public class JavaConfig {
+}
 ```
 
 As an alternative, in Spring XML, it can be enabled by declaring it in Spring XML files like so:
@@ -18,3 +19,40 @@ As an alternative, in Spring XML, it can be enabled by declaring it in Spring XM
  `<context:annotation-config/>`
 
 # Using @Autowired
+Wiring allows the Spring container to automatically resolve dependencies between collaborating beans by inspecting the beans that have been defined.
+
+Once annotation injection is enabled, autowiring can be used on properties, setters, and constructors.
+
+Noted that we only @Autowired the component that we implemented in the project. In another word, we do not @Autowired `int` `double` `String` etc.
+
+## 1. @Autowired on Properties
+The annotation can be used directly on properties, therefore eliminating the need for getters and setters:
+```
+@Component("item1")
+public class Item {
+ 
+    public Item getItem(){
+        return "Mashed Potato";    
+    }
+}
+```
+```
+@Component
+public class Store {
+ 
+    @Autowired
+    private Item item;
+ 
+}
+```
+
+If there's more than one bean of the same type, we can use the @Qualifier annotation to reference a bean by name:
+
+```
+public class Store {
+     
+    @Autowired
+    @Qualifier("item1")
+    private Item item;
+}
+```
