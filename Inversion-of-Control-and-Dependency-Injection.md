@@ -44,6 +44,3 @@ public class Store {
     }
 }
 ```
-
-[Reference](https://www.baeldung.com/inversion-control-and-dependency-injection-in-spring)
-
