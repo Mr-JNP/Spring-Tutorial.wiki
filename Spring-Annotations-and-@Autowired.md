@@ -23,7 +23,7 @@ Wiring allows the Spring container to automatically resolve dependencies between
 
 Once annotation injection is enabled, autowiring can be used on properties, setters, and constructors.
 
-Noted that we only @Autowired the component that we implemented in the project. In another word, we do not @Autowired `int` `double` `String` etc.
+Noted that we only `@Autowired` the component that we implemented in the project. In another word, we do not @Autowired `int` `double` `String` etc.
 
 ## 1. @Autowired on Properties
 The annotation can be used directly on properties, therefore eliminating the need for getters and setters:
@@ -46,9 +46,10 @@ public class Store {
 }
 ```
 
-If there's more than one bean of the same type, we can use the @Qualifier annotation to reference a bean by name:
+If there's more than one bean of the same type, we can use the `@Qualifier` annotation to reference a bean by name:
 
 ```
+@Component
 public class Store {
      
     @Autowired
@@ -56,3 +57,36 @@ public class Store {
     private Item item;
 }
 ```
+## 2. @Autowired on Setters
+The `@Autowired` annotation can be used on setter methods. In the below example, when the annotation is used on the setter method, the setter method is called with the instance of Item when Store object is instantiated:
+
+```
+@Component
+public class Store {
+     
+    private Item item;
+    
+    @Autowired
+    public void setItem(Item item){
+        this.item = item;
+    }
+}
+```
+
+## 3. @Autowired on Constructors
+The `@Autowired` annotation can also be used on constructors. In the below example, when the annotation is used on a constructor, an instance of Item is injected as an argument to the constructor when Store is created:
+```
+@Component
+public class Store {
+     
+    private Item item;
+    
+    @Autowired
+    public Store(Item item){
+        this.item = item;
+    }
+}
+```
+
+## Note:
+Any type of `@Autowired` works fine. Just be consistent with your `@Autowired` implementation
