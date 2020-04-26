@@ -89,4 +89,4 @@ public class Store {
 ```
 
 ## Note:
-Any type of `@Autowired` works fine. Just be consistent with your `@Autowired` implementation
+Any type of `@Autowired` aside from autowiring on the field works fine. Just be consistent with your `@Autowired` implementation
